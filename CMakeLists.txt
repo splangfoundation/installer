@@ -8,5 +8,5 @@ add_executable(sp_uninstall tools/uninstall/main.cpp)
 set_target_properties(sp_uninstall PROPERTIES OUTPUT_NAME "uninstall")
 
 if(WIN32)
-    add_executable(sp_setup installer/sp_setup.cpp)
+    add_executable(sp_setup WIN32 installer/sp_setup.cpp)
 endif()

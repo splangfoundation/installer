@@ -2,13 +2,13 @@
 # SP Programming Language - Windows Distribution & Installer Packager
 # ==============================================================================
 # Builds release artifacts and packages:
-#   1. Standalone portable archive: dist/sp-4.0.0-windows-x64.zip
+#   1. Standalone portable archive: dist/sp-4.1.1-windows-x64.zip
 #   2. Windows GUI Installer:       dist/sp-setup.exe (if Inno Setup is available)
 # ==============================================================================
 
 [CmdletBinding()]
 param(
-    [string]$Version = "4.0.0",
+    [string]$Version = "4.1.1",
     [switch]$SkipBuild
 )
 

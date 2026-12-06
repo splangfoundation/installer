@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+PackageIdentifier: SPLang.SP
+PackageVersion: 4.1.1
+MinimumOSVersion: 10.0.0.0
+InstallModes:
+  - interactive
+  - silent
+Installers:
+  - Architecture: x64
+    InstallerType: zip
+    InstallerUrl: https://dl.splang.shantopaul.com/sp-4.1.1-windows-x64.zip
+    InstallerSha256: 4618EDF3E37ECABD79E2D1BABAF8F8AFAC17E0C198480D9AD6EAF51CC96A5A6F
+    NestedInstallerType: portable
+    NestedInstallerFiles:
+      - RelativeFilePath: bin\spc.exe
+        PortableCommandAlias: spc
+      - RelativeFilePath: bin\spm.exe
+        PortableCommandAlias: spm
+      - RelativeFilePath: bin\spls.exe
+        PortableCommandAlias: spls
+      - RelativeFilePath: bin\spd.exe
+        PortableCommandAlias: spd
+ManifestType: installer
+ManifestVersion: 1.6.0

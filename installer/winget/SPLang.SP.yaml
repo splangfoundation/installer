@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
 PackageIdentifier: SPLang.SP
-PackageVersion: 4.0.0
+PackageVersion: 4.1.1
 PackageLocale: en-US
 PackageName: SP Programming Language
 Publisher: Shanto Paul
@@ -26,8 +26,8 @@ Commands:
 Installers:
   - Architecture: x64
     InstallerType: zip
-    InstallerUrl: https://dl.splang.shantopaul.com/sp-4.0.0-windows-x64.zip
-    InstallerSha256: 0B76D2512DE1D02ACEF12E8AE2C479573E7FC6AC0C44E9D09701BFA2A771A5A8
+    InstallerUrl: https://dl.splang.shantopaul.com/sp-4.1.1-windows-x64.zip
+    InstallerSha256: 4618EDF3E37ECABD79E2D1BABAF8F8AFAC17E0C198480D9AD6EAF51CC96A5A6F
     NestedInstallerType: portable
     NestedInstallerFiles:
       - RelativeFilePath: bin\spc.exe

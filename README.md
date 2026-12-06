@@ -17,4 +17,3 @@ irm https://dl.splang.shantopaul.com/install.ps1 | iex
 ## Links
 
 - Core toolchain releases: https://github.com/splangfoundation/splang/releases
-- Original monorepo history: https://github.com/shantopaul/SP-Language

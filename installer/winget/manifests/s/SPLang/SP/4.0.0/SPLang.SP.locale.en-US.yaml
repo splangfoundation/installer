@@ -4,12 +4,12 @@ PackageVersion: 4.0.0
 PackageLocale: en-US
 Publisher: Shanto Paul
 PublisherUrl: https://shantopaul.com
-PublisherSupportUrl: https://github.com/shantopaul/SP-Language/issues
+PublisherSupportUrl: https://github.com/splangfoundation/splang/issues
 Author: Shanto Paul
 PackageName: SP Programming Language
 PackageUrl: https://splang.shantopaul.com
 License: MIT
-LicenseUrl: https://github.com/shantopaul/SP-Language/blob/main/LICENSE
+LicenseUrl: https://github.com/splangfoundation/splang/blob/main/LICENSE
 Copyright: Copyright (c) 2026 Shanto Paul
 ShortDescription: High-performance, memory-safe systems and cloud backend programming language
 Description: SP is a modern compiled systems and backend programming language featuring native AOT compilation via LLVM, leak-free Automatic Reference Counting (ARC), zero-cost abstractions, built-in concurrency, high-performance HTTP engine, and seamless package management.
@@ -21,7 +21,7 @@ Tags:
   - backend
   - llvm
   - developer-tools
-ReleaseNotesUrl: https://github.com/shantopaul/SP-Language/releases/tag/v4.0.0
+ReleaseNotesUrl: https://github.com/splangfoundation/splang/releases/tag/v4.0.0
 Documentations:
   - DocumentLabel: Documentation
     DocumentUrl: https://docs.splang.shantopaul.com

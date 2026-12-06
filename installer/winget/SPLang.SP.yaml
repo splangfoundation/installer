@@ -6,7 +6,7 @@ PackageName: SP Programming Language
 Publisher: Shanto Paul
 Author: Shanto Paul
 License: MIT
-LicenseUrl: https://github.com/shantopaul/SP-Language/blob/main/LICENSE
+LicenseUrl: https://github.com/splangfoundation/splang/blob/main/LICENSE
 ShortDescription: High-performance, memory-safe systems and cloud backend programming language
 Description: SP is a modern compiled systems and backend programming language featuring native AOT compilation via LLVM, leak-free Automatic Reference Counting (ARC), zero-cost abstractions, built-in concurrency, high-performance HTTP engine, and seamless package management.
 Moniker: splang

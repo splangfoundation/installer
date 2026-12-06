@@ -156,8 +156,8 @@ else
         "https://dl.splang.shantopaul.com/${TAR_NAME}"
         "https://splang.shantopaul.com/downloads/${TAR_NAME}"
         "https://downloads.splang.shantopaul.com/${TAR_NAME}"
-        "https://github.com/shantopaul/SP-Language/releases/download/v${VERSION}/${TAR_NAME}"
-        "https://github.com/shantopaul/SP-Language/releases/latest/download/sp-${OS}-${ARCH}.tar.gz"
+        "https://github.com/splangfoundation/splang/releases/download/v${VERSION}/${TAR_NAME}"
+        "https://github.com/splangfoundation/splang/releases/latest/download/sp-${OS}-${ARCH}.tar.gz"
     )
 
     DOWNLOADED=0

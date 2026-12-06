@@ -330,8 +330,8 @@ if ($isLocalRepo) {
         $Urls += "https://dl.splang.shantopaul.com/$($zn)?v=$($Version)&t=$($ts)"
         $Urls += "https://splang.shantopaul.com/downloads/$($zn)?v=$($Version)&t=$($ts)"
         $Urls += "https://downloads.splang.shantopaul.com/$($zn)?v=$($Version)&t=$($ts)"
-        $Urls += "https://github.com/shantopaul/SP-Language/releases/download/v$($Version)/$($zn)"
-        $Urls += "https://github.com/shantopaul/SP-Language/releases/latest/download/$($zn)"
+        $Urls += "https://github.com/splangfoundation/splang/releases/download/v$($Version)/$($zn)"
+        $Urls += "https://github.com/splangfoundation/splang/releases/latest/download/$($zn)"
     }
     
     $Downloaded = $false
@@ -514,7 +514,7 @@ if ($hasClang -or $hasClangC -or $hasBundled) {
     $tcUrls = @(
         "https://dl.splang.shantopaul.com/toolchain-win64.zip",
         "https://splang.shantopaul.com/downloads/toolchain-win64.zip",
-        "https://github.com/shantopaul/SP-Language/releases/download/v$($Version)/toolchain-win64.zip"
+        "https://github.com/splangfoundation/splang/releases/download/v$($Version)/toolchain-win64.zip"
     )
     $tcZip = Join-Path $env:TEMP "sp_toolchain_$([Guid]::NewGuid().ToString('N')).zip"
 
